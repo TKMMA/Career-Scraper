@@ -1,6 +1,16 @@
 {
   "civil_service": [
     {
+      "title": "Geothermal Compliance Specialist",
+      "job_number": "26-0430",
+      "division": "DLNR",
+      "location": "Hilo, Hawaii Island",
+      "yearly_salary": 66324.0,
+      "posted": "Wed, 16 Dec 2026",
+      "closing": "Continuous",
+      "link": "https://www.governmentjobs.com/careers/hawaii/jobs/5548734-0"
+    },
+    {
       "title": "Park Caretaker I",
       "job_number": "26-0447",
       "division": "DLNR",
@@ -9,16 +19,6 @@
       "posted": "Fri, 11 Dec 2026",
       "closing": "Continuous",
       "link": "https://www.governmentjobs.com/careers/hawaii/jobs/5576580-0"
-    },
-    {
-      "title": "Geothermal Compliance Specialist",
-      "job_number": "26-0430",
-      "division": "DLNR",
-      "location": "Hilo, Hawaii Island",
-      "yearly_salary": 66324.0,
-      "posted": "Fri, 27 Nov 2026",
-      "closing": "Continuous",
-      "link": "https://www.governmentjobs.com/careers/hawaii/jobs/5548734-0"
     },
     {
       "title": "Park Caretaker I",
@@ -112,5 +112,5 @@
     }
   ],
   "rcuh": [],
-  "generated_at_utc": "2026-12-16T08:23:30.318321+00:00"
+  "generated_at_utc": "2026-12-16T23:49:38.882359+00:00"
 }
