@@ -1,6 +1,16 @@
 {
   "civil_service": [
     {
+      "title": "Natural Resources Management Specialist IV",
+      "job_number": "26-0459",
+      "division": "DLNR",
+      "location": "Lihue, Kauai",
+      "yearly_salary": 66324.0,
+      "posted": "Wed, 30 Dec 2026",
+      "closing": "Continuous",
+      "link": "https://www.governmentjobs.com/careers/hawaii/jobs/5588157-0"
+    },
+    {
       "title": "Geothermal Compliance Specialist",
       "job_number": "26-0430",
       "division": "DLNR",
@@ -112,5 +122,5 @@
     }
   ],
   "rcuh": [],
-  "generated_at_utc": "2026-12-29T23:12:05.322980+00:00"
+  "generated_at_utc": "2026-12-30T23:54:00.173378+00:00"
 }
